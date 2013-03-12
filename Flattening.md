@@ -1,18 +1,5 @@
 The purpose of this method is to flatten the control flow graph of a program.
 
-<<<<<<< HEAD
-Here is an exmaple. Consider this very simple C program : 
-
-` #include <stdlib.h>
-> int main(int argc, char** argv) {
->	int a = atoi(argv[1]);
->	if(a == 0)
->		return 1;
->	else
->		return 10;
->	return 0;
-> } `
-=======
 Here is an example. Consider this very simple C program : 
 ```
 #include <stdlib.h>
@@ -25,7 +12,6 @@ int main(int argc, char** argv) {
   return 0;
 }
 ```
->>>>>>> f1492fbb4efefe4697f3378d0096c902666d8bad
 
 The flattening method will transform this code into this one : 
 ```
