@@ -2,7 +2,7 @@ The purpose of this method is to flatten the control flow graph of a program.
 
 Here is an exmaple. Consider this very simple C program : 
 
-> #include <stdlib.h>
+` #include <stdlib.h>
 > int main(int argc, char** argv) {
 >	int a = atoi(argv[1]);
 >	if(a == 0)
@@ -10,7 +10,7 @@ Here is an exmaple. Consider this very simple C program :
 >	else
 >		return 10;
 >	return 0;
-> }
+> } `
 
 The flattening method will transform this code into this one : 
 
