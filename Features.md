@@ -3,14 +3,3 @@ Here is a list of the different features that are currently available :
 * [[Bogus Control Flow|Bogus Control Flow]] `-mllvm -bcf`
 * [[Control Flow Flattening|Control Flow Flattening]] `-mllvm -fla`
 * [[Functions annotations|Functions annotations]]
-
-Currently under heavy development :
-* Functions merging
-* Tamper proofing
-
-Foreseen developments:
-
-* Constants encryption
-* Junk code insertion
-* Anti-debugging tricks insertion
-* ...
