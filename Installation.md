@@ -2,7 +2,7 @@ You will find here some informations on how to get, build and use our project.
 
 # Getting the sources and building
 
-We maintain several branches: the one named `llvm-4.0` is the latest official (i.e., non-dev) version and is based on the latest version 4.0.1 released by the LLVM team. Older branches are also available: `llvm-3.3`, `llvm-3.4`, `llvm-3.5`, `llvm-3.6.1`
+We maintain several branches: the one named `llvm-4.0` is the latest official (i.e., non-dev) version and is based on the version 4.0.1 released by the LLVM team. Older branches are also available: `llvm-3.3`, `llvm-3.4`, `llvm-3.5`, `llvm-3.6.1`
 
 At the moment, all our obfuscation transforms have been ported in all branches. 
 
