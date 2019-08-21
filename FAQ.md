@@ -8,7 +8,7 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29
 
 **What is tamper-proofing?**
 
-Software tamper-proofing consists in generating code that is able to detect modifications, and to react to it. Currently, Obfuscator-LLVM does not implement code tamper-proofing, but we are working on it intensely. 
+Software tamper-proofing consists in generating code that is able to detect modifications, and to react to it. Currently, Obfuscator-LLVM does not implement code tamper-proofing. 
 
 **How secure is Obfuscator-LLVM?**
 
